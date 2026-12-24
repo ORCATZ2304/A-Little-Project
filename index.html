@@ -494,7 +494,7 @@
             Aku tau mungkin setelah ini kita akan sibuk masing-masing, kita bakal punya kegiatan masing-masing, yang mungkin bikin kita ga bisa dcan kayak dulu... But please remember this: I will always hope the best for you, and I will always be here if you need me.
           </p>
           <p>
-            Semangat ya mak, jangan lupa minum, jangan lupa makan... kalo capek... istirahat ya, jangan dipaksa, kasian tubuh kamu. Jaga diri di sana... enjoy Korea, I know you will have great memories there. See you later mak... Thank you for being one of the most beautiful chapters in my life... Until we meet again, when fate decides that our paths should cross once more.
+            Semangat ya mak, jangan lupa minum, jangan lupa makan... kalo capek... istirahat ya, jangan dipaksa, kasian tubuh kamu. Jaga diri di sana... enjoy Korea, I know you will have great memories there. See you later mak... Thank you for being one of the most beautiful chapters in my life... And thank you for making me a better person... Until we meet again, when fate decides that our paths should cross once more.
           </p>
         </div>
 
@@ -515,7 +515,7 @@
     // =========================================================
     const FLIGHT_CONFIG = {
       // Format ISO: "YYYY-MM-DDTHH:MM:SS+07:00" (+07:00 untuk WIB)
-      takeoffISO: "2026-12-24T22:00:00+07:00",
+      takeoffISO: "2026-12-24T23:45:00+07:00",
       passengerName: "IMAK",
       originCode: "CGK",
       originCity: "Jakarta",
@@ -553,7 +553,7 @@
     document.getElementById("planeIcon").addEventListener("click", () => {
       planeTapCount++;
       if (planeTapCount >= 5) {
-        forceUnlock = true;
+        forceUnlock = false;
         updateClock();
       }
     });
