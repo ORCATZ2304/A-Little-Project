@@ -1,4 +1,4 @@
-const CACHE_NAME = "inflight-pass-v1";
+const CACHE_NAME = "inflight-pass-v7";
 const ASSETS = ["./", "./index.html"];
 
 self.addEventListener("install", (event) => {

@@ -200,7 +200,6 @@
       gap: 6px;
       padding: 0 10px;
       color: var(--accent);
-      cursor: pointer;
       user-select: none;
     }
 
@@ -546,17 +545,7 @@
     const openBtnEl = document.getElementById("openBtn");
     const letterContainerEl = document.getElementById("letterContainer");
 
-    let forceUnlock = new URLSearchParams(window.location.search).get("preview") === "1";
     let isUnlocked = false;
-    let planeTapCount = 0;
-
-    document.getElementById("planeIcon").addEventListener("click", () => {
-      planeTapCount++;
-      if (planeTapCount >= 5) {
-        forceUnlock = false;
-        updateClock();
-      }
-    });
 
     openBtnEl.addEventListener("click", () => {
       sealedBoxEl.style.display = "none";
@@ -573,7 +562,7 @@
 
       const diff = takeoffDate.getTime() - now.getTime();
 
-      if (diff <= 0 || forceUnlock) {
+      if (diff <= 0) {
         if (!isUnlocked) {
           isUnlocked = true;
           statusPillEl.textContent = "IN THE AIR";
